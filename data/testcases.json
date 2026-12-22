@@ -1,0 +1,2013 @@
+{
+  "TC_DANGKY_001": {
+    "name": "Kiểm tra đăng ký tài khoản với dữ liệu hợp lệ",
+    "feature": "Đăng ký tài khoản",
+    "priority": "High"
+  },
+  "TC_DANGKY_002": {
+    "name": "Kiểm tra đăng ký khi bỏ trống trường Tài khoản",
+    "feature": "Đăng ký tài khoản",
+    "priority": "High"
+  },
+  "TC_DANGKY_003": {
+    "name": "Kiểm tra đăng ký khi bỏ trống trường Mật khẩu",
+    "feature": "Đăng ký tài khoản",
+    "priority": "High"
+  },
+  "TC_DANGKY_004": {
+    "name": "Kiểm tra đăng ký khi bỏ trống trường Nhập lại mật khẩu",
+    "feature": "Đăng ký tài khoản",
+    "priority": "High"
+  },
+  "TC_DANGKY_005": {
+    "name": "Kiểm tra đăng ký khi bỏ trống trường Họ tên",
+    "feature": "Đăng ký tài khoản",
+    "priority": "High"
+  },
+  "TC_DANGKY_006": {
+    "name": "Kiểm tra đăng ký khi bỏ trống trường Email",
+    "feature": "Đăng ký tài khoản",
+    "priority": "High"
+  },
+  "TC_DANGKY_007": {
+    "name": "Kiểm tra đăng ký khi bỏ trống toàn bộ trường bắt buộc",
+    "feature": "Đăng ký tài khoản",
+    "priority": "High"
+  },
+  "TC_DANGKY_008": {
+    "name": "Kiểm tra đăng ký với Mật khẩu và Nhập lại mật khẩu không trùng khớp",
+    "feature": "Đăng ký tài khoản",
+    "priority": "High"
+  },
+  "TC_DANGKY_009": {
+    "name": "Kiểm tra Mật khẩu được che mặc định",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Medium"
+  },
+  "TC_DANGKY_010": {
+    "name": "Kiểm tra hiển thị Mật khẩu khi nhấn biểu tượng mắt",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Medium"
+  },
+  "TC_DANGKY_011": {
+    "name": "Kiểm tra ẩn Mật khẩu khi nhấn lại biểu tượng mắt",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Medium"
+  },
+  "TC_DANGKY_012": {
+    "name": "Kiểm tra Nhập lại mật khẩu được che mặc định",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Medium"
+  },
+  "TC_DANGKY_013": {
+    "name": "Kiểm tra hiển thị Nhập lại mật khẩu khi nhấn biểu tượng mắt",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Medium"
+  },
+  "TC_DANGKY_014": {
+    "name": "Kiểm tra ẩn nhập lại mật khẩu khi nhấn lại biểu tượng mắt",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Medium"
+  },
+  "TC_DANGKY_015": {
+    "name": "Kiểm tra đăng ký với Email đúng định dạng",
+    "feature": "Đăng ký tài khoản",
+    "priority": "High"
+  },
+  "TC_DANGKY_016": {
+    "name": "Kiểm tra đăng ký với Email thiếu ký tự @",
+    "feature": "Đăng ký tài khoản",
+    "priority": "High"
+  },
+  "TC_DANGKY_017": {
+    "name": "Kiểm tra đăng ký với Email thiếu Domain",
+    "feature": "Đăng ký tài khoản",
+    "priority": "High"
+  },
+  "TC_DANGKY_018": {
+    "name": "Kiểm tra đăng ký với Email chứa khoảng trắng đầu cuối",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Medium"
+  },
+  "TC_DANGKY_019": {
+    "name": "Kiểm tra đăng ký với Tài khoản đã tồn tại",
+    "feature": "Đăng ký tài khoản",
+    "priority": "High"
+  },
+  "TC_DANGKY_020": {
+    "name": "Kiểm tra đăng ký với Email đã tồn tại",
+    "feature": "Đăng ký tài khoản",
+    "priority": "High"
+  },
+  "TC_DANGKY_021": {
+    "name": "Kiểm tra đăng ký với Tài khoản vượt quá độ dài tối đa",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Medium"
+  },
+  "TC_DANGKY_022": {
+    "name": "Kiểm tra đăng ký với Mật khẩu vượt quá độ dài tối đa",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Medium"
+  },
+  "TC_DANGKY_023": {
+    "name": "Kiểm tra tài khoản chứa ký tự đặc biệt",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Medium"
+  },
+  "TC_DANGKY_024": {
+    "name": "Kiểm tra đăng ký với Mật khẩu không đáp ứng chính sách bảo mật",
+    "feature": "Đăng ký tài khoản",
+    "priority": "High"
+  },
+  "TC_DANGKY_025": {
+    "name": "Kiểm tra Nhập Họ tên có ký tự tiếng Việt",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Medium"
+  },
+  "TC_DANGKY_026": {
+    "name": "Kiểm tra thứ tự Tab trên form Đăng ký",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Low"
+  },
+  "TC_DANGKY_027": {
+    "name": "Kiểm tra nút ĐĂNG KÝ khi dữ liệu không hợp lệ",
+    "feature": "Đăng ký tài khoản",
+    "priority": "High"
+  },
+  "TC_DANGKY_028": {
+    "name": "Kiểm tra vị trí hiển thị thông báo lỗi",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Medium"
+  },
+  "TC_DANGKY_029": {
+    "name": "Kiểm tra dữ liệu hợp lệ không bị mất khi validation lỗi",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Medium"
+  },
+  "TC_DANGKY_030": {
+    "name": "Kiểm tra Đăng ký bằng phím Enter",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Medium"
+  },
+  "TC_DANGKY_031": {
+    "name": "Kiểm tra nhấn ĐĂNG KÝ nhiều lần liên tục",
+    "feature": "Đăng ký tài khoản",
+    "priority": "High"
+  },
+  "TC_DANGKY_032": {
+    "name": "Kiểm tra đăng ký khi mất kết nối mạng",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Medium"
+  },
+  "TC_DANGKY_033": {
+    "name": "Kiểm tra XSS tại trường Tài khoản/Họ tên",
+    "feature": "Đăng ký tài khoản",
+    "priority": "High"
+  },
+  "TC_DANGKY_034": {
+    "name": "Kiểm tra SQL Injection tại trường Tài khoản",
+    "feature": "Đăng ký tài khoản",
+    "priority": "High"
+  },
+  "TC_DANGKY_035": {
+    "name": "Kiểm tra giao diện trên các trình duyệt hỗ trợ",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Medium"
+  },
+  "TC_DANGKY_036": {
+    "name": "Kiểm tra Responsive màn hình Đăng ký",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Medium"
+  },
+  "TC_DANGKY_037": {
+    "name": "Kiểm tra liên kết Đăng nhập",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Medium"
+  },
+  "TC_DANGKY_038": {
+    "name": "Kiểm tra khoảng trắng đầu/cuối dữ liệu",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Medium"
+  },
+  "TC_DANGKY_039": {
+    "name": "Kiểm tra Copy/Paste vào trường Mật khẩu",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Low"
+  },
+  "TC_DANGKY_040": {
+    "name": "Kiểm tra mật khẩu không được trả về plaintext",
+    "feature": "Đăng ký tài khoản",
+    "priority": "High"
+  },
+  "TC_DANGKY_041": {
+    "name": "Kiểm tra tài khoản được tạo và có thể đăng nhập sau đăng ký",
+    "feature": "Đăng ký tài khoản",
+    "priority": "High"
+  },
+  
+  "TC_DANGKY_043": {
+    "name": "Kiểm tra nhập khoảng trắng ở tất cả các trường bắt buộc",
+    "feature": "Đăng ký tài khoản",
+    "priority": "High"
+  },
+  "TC_DANGKY_044": {
+    "name": "Kiểm tra độ dài Tài khoản tại giá trị tối thiểu",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Medium"
+  },
+  "TC_DANGKY_045": {
+    "name": "Kiểm tra Mật khẩu tại độ dài tối thiểu",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Medium"
+  },
+  "TC_DANGKY_046": {
+    "name": "Kiểm tra Họ tên chứa số",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Medium"
+  },
+  "TC_DANGKY_047": {
+    "name": "Kiểm tra Unicode/Tiếng Việt trên toàn bộ form",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Medium"
+  },
+  "TC_DANGKY_048": {
+    "name": "Kiểm tra dấu * tại các trường bắt buộc",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Medium"
+  },
+  "TC_DANGKY_049": {
+    "name": "Kiểm tra đăng ký thành công chỉ tạo một tài khoản",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Medium"
+  },
+  "TC_DANGKY_050": {
+    "name": "Kiểm tra trạng thái sau khi đăng ký thành công",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Medium"
+  },
+  "TC_DANGKY_051": {
+    "name": "Kiểm tra Mật khẩu có 5 ký tự (biên dưới - 1)",
+    "feature": "Đăng ký tài khoản",
+    "priority": "High"
+  },
+  "TC_DANGKY_052": {
+    "name": "Kiểm tra Mật khẩu có 7 ký tự (biên dưới + 1)",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Medium"
+  },
+  "TC_DANGKY_053": {
+    "name": "Kiểm tra Tài khoản trùng nhưng khác chữ hoa/thường",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Medium"
+  },
+  "TC_DANGKY_054": {
+    "name": "Kiểm tra Email trùng nhưng khác chữ hoa/thường",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Medium"
+  },
+  "TC_DANGKY_055": {
+    "name": "Kiểm tra Email chứa 2 ký tự @",
+    "feature": "Đăng ký tài khoản",
+    "priority": "High"
+  },
+  "TC_DANGKY_056": {
+    "name": "Kiểm tra Email thiếu phần tên trước @",
+    "feature": "Đăng ký tài khoản",
+    "priority": "High"
+  },
+  "TC_DANGKY_057": {
+    "name": "Kiểm tra Email hợp lệ có ký tự + và subdomain",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Medium"
+  },
+  "TC_DANGKY_058": {
+    "name": "Kiểm tra Email có khoảng trắng ở giữa",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Medium"
+  },
+  "TC_DANGKY_059": {
+    "name": "Kiểm tra Họ tên chỉ gồm ký tự đặc biệt/emoji",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Medium"
+  },
+  "TC_DANGKY_060": {
+    "name": "Kiểm tra Họ tên vượt độ dài tối đa (300 ký tự)",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Medium"
+  },
+  "TC_DANGKY_061": {
+    "name": "Kiểm tra Email vượt độ dài tối đa (> 254 ký tự)",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Medium"
+  },
+  "TC_DANGKY_062": {
+    "name": "Kiểm tra Tài khoản chứa khoảng trắng ở giữa",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Medium"
+  },
+  "TC_DANGKY_063": {
+    "name": "Kiểm tra Tài khoản có dấu tiếng Việt",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Medium"
+  },
+  "TC_DANGKY_064": {
+    "name": "Kiểm tra form được reset khi đóng và mở lại popup Đăng ký",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Low"
+  },
+  "TC_DANGKY_065": {
+    "name": "Kiểm tra Back/Refresh sau khi đăng ký thành công không tạo tài khoản trùng",
+    "feature": "Đăng ký tài khoản",
+    "priority": "Medium"
+  },
+  "TC_DANGKY_066": {
+    "name": "Kiểm tra Đăng ký khi mạng chậm (Slow 3G)",
+    "feature": "Đăng ký tài khoản",
+    "priority": "High"
+  },
+  "TC_DANGNHAP_001": {
+    "name": "Kiểm tra hiển thị màn hình Đăng nhập",
+    "feature": "Đăng nhập",
+    "priority": "High"
+  },
+  "TC_DANGNHAP_002": {
+    "name": "Kiểm tra hiển thị tiêu đề Đăng nhập",
+    "feature": "Đăng nhập",
+    "priority": "Medium"
+  },
+  "TC_DANGNHAP_003": {
+    "name": "Kiểm tra hiển thị trường Tài Khoản",
+    "feature": "Đăng nhập",
+    "priority": "High"
+  },
+  "TC_DANGNHAP_004": {
+    "name": "Kiểm tra hiển thị trường Mật Khẩu",
+    "feature": "Đăng nhập",
+    "priority": "High"
+  },
+  "TC_DANGNHAP_005": {
+    "name": "Kiểm tra hiển thị checkbox Nhớ tài khoản",
+    "feature": "Đăng nhập",
+    "priority": "Medium"
+  },
+  "TC_DANGNHAP_006": {
+    "name": "Kiểm tra hiển thị nút ĐĂNG NHẬP",
+    "feature": "Đăng nhập",
+    "priority": "High"
+  },
+  "TC_DANGNHAP_007": {
+    "name": "Kiểm tra link Đăng ký",
+    "feature": "Đăng nhập",
+    "priority": "High"
+  },
+  "TC_DANGNHAP_008": {
+    "name": "Kiểm tra đăng nhập thành công với thông tin hợp lệ",
+    "feature": "Đăng nhập",
+    "priority": "High"
+  },
+  "TC_DANGNHAP_009": {
+    "name": "Kiểm tra đăng nhập thất bại khi sai Mật Khẩu",
+    "feature": "Đăng nhập",
+    "priority": "High"
+  },
+  "TC_DANGNHAP_010": {
+    "name": "Kiểm tra đăng nhập thất bại khi Tài Khoản không tồn tại",
+    "feature": "Đăng nhập",
+    "priority": "High"
+  },
+  "TC_DANGNHAP_011": {
+    "name": "Kiểm tra đăng nhập khi bỏ trống Tài Khoản",
+    "feature": "Đăng nhập",
+    "priority": "High"
+  },
+  "TC_DANGNHAP_012": {
+    "name": "Kiểm tra đăng nhập khi bỏ trống Mật Khẩu",
+    "feature": "Đăng nhập",
+    "priority": "High"
+  },
+  "TC_DANGNHAP_013": {
+    "name": "Kiểm tra đăng nhập khi bỏ trống cả hai trường",
+    "feature": "Đăng nhập",
+    "priority": "High"
+  },
+  "TC_DANGNHAP_014": {
+    "name": "Kiểm tra nhập khoảng trắng vào Tài Khoản",
+    "feature": "Đăng nhập",
+    "priority": "High"
+  },
+  "TC_DANGNHAP_015": {
+    "name": "Kiểm tra nhập khoảng trắng vào Mật Khẩu",
+    "feature": "Đăng nhập",
+    "priority": "High"
+  },
+  "TC_DANGNHAP_016": {
+    "name": "Kiểm tra nhập dữ liệu Tài Khoản",
+    "feature": "Đăng nhập",
+    "priority": "Medium"
+  },
+  "TC_DANGNHAP_017": {
+    "name": "Kiểm tra nhập dữ liệu Mật Khẩu",
+    "feature": "Đăng nhập",
+    "priority": "High"
+  },
+  "TC_DANGNHAP_018": {
+    "name": "Kiểm tra chức năng ẩn/hiện Mật Khẩu",
+    "feature": "Đăng nhập",
+    "priority": "High"
+  },
+  "TC_DANGNHAP_019": {
+    "name": "Kiểm tra chọn Nhớ tài khoản",
+    "feature": "Đăng nhập",
+    "priority": "High"
+  },
+  "TC_DANGNHAP_020": {
+    "name": "Kiểm tra không chọn Nhớ tài khoản",
+    "feature": "Đăng nhập",
+    "priority": "Medium"
+  },
+  "TC_DANGNHAP_021": {
+    "name": "Kiểm tra đăng nhập bằng phím Enter",
+    "feature": "Đăng nhập",
+    "priority": "High"
+  },
+  "TC_DANGNHAP_022": {
+    "name": "Kiểm tra giới hạn độ dài Tài Khoản",
+    "feature": "Đăng nhập",
+    "priority": "Medium"
+  },
+  "TC_DANGNHAP_023": {
+    "name": "Kiểm tra giới hạn độ dài Mật Khẩu",
+    "feature": "Đăng nhập",
+    "priority": "Medium"
+  },
+  "TC_DANGNHAP_024": {
+    "name": "Kiểm tra ký tự đặc biệt Tài Khoản",
+    "feature": "Đăng nhập",
+    "priority": "Medium"
+  },
+  "TC_DANGNHAP_025": {
+    "name": "Kiểm tra phân biệt chữ hoa chữ thường của Mật Khẩu",
+    "feature": "Đăng nhập",
+    "priority": "High"
+  },
+  "TC_DANGNHAP_026": {
+    "name": "Kiểm tra khoảng trắng đầu/cuối Tài Khoản",
+    "feature": "Đăng nhập",
+    "priority": "High"
+  },
+  "TC_DANGNHAP_027": {
+    "name": "Kiểm tra click ĐĂNG NHẬP nhiều lần liên tục",
+    "feature": "Đăng nhập",
+    "priority": "High"
+  },
+  "TC_DANGNHAP_028": {
+    "name": "Kiểm tra đăng nhập khi mất kết nối mạng",
+    "feature": "Đăng nhập",
+    "priority": "High"
+  },
+  "TC_DANGNHAP_029": {
+    "name": "Kiểm tra không hiển thị Mật Khẩu dạng plain text",
+    "feature": "Đăng nhập",
+    "priority": "High"
+  },
+  "TC_DANGNHAP_030": {
+    "name": "Kiểm tra chống SQL Injection tại Tài Khoản",
+    "feature": "Đăng nhập",
+    "priority": "High"
+  },
+  "TC_DANGNHAP_031": {
+    "name": "Kiểm tra chống XSS tại Tài Khoản",
+    "feature": "Đăng nhập",
+    "priority": "High"
+  },
+  "TC_DANGNHAP_032": {
+    "name": "Kiểm tra thứ tự Tab trên màn hình",
+    "feature": "Đăng nhập",
+    "priority": "Medium"
+  },
+  "TC_DANGNHAP_033": {
+    "name": "Kiểm tra responsive màn hình Đăng nhập",
+    "feature": "Đăng nhập",
+    "priority": "Medium"
+  },
+  "TC_DANGNHAP_034": {
+    "name": "Kiểm tra màn hình trên Chrome",
+    "feature": "Đăng nhập",
+    "priority": "Medium"
+  },
+  "TC_DANGNHAP_035": {
+    "name": "Kiểm tra màn hình trên Edge",
+    "feature": "Đăng nhập",
+    "priority": "Medium"
+  },
+  "TC_DANGNHAP_036": {
+    "name": "Kiểm tra validation không làm vỡ giao diện",
+    "feature": "Đăng nhập",
+    "priority": "Medium"
+  },
+  "TC_DANGNHAP_037": {
+    "name": "Kiểm tra focus khi mở màn hình Login",
+    "feature": "Đăng nhập",
+    "priority": "Low"
+  },
+  "TC_DANGNHAP_038": {
+    "name": "Kiểm tra click label Nhớ tài khoản",
+    "feature": "Đăng nhập",
+    "priority": "Low"
+  },
+  "TC_DANGNHAP_039": {
+    "name": "Kiểm tra trạng thái nút ĐĂNG NHẬP khi chưa nhập dữ liệu",
+    "feature": "Đăng nhập",
+    "priority": "High"
+  },
+  "TC_DANGNHAP_040": {
+    "name": "Kiểm tra thông tin đăng nhập không bị mất khi validation lỗi",
+    "feature": "Đăng nhập",
+    "priority": "Medium"
+  },
+  "TC_DANGNHAP_041": {
+    "name": "Kiểm tra đăng nhập với Tài Khoản khác chữ hoa/thường",
+    "feature": "Đăng nhập",
+    "priority": "Medium"
+  },
+  "TC_DANGNHAP_042": {
+    "name": "Kiểm tra đăng nhập bằng Email thay cho Tài Khoản",
+    "feature": "Đăng nhập",
+    "priority": "Medium"
+  },
+  "TC_DANGNHAP_043": {
+    "name": "Kiểm tra đăng nhập sai mật khẩu 5 lần liên tiếp (dò mật khẩu)",
+    "feature": "Đăng nhập",
+    "priority": "High"
+  },
+  "TC_DANGNHAP_044": {
+    "name": "Kiểm tra giữ trạng thái đăng nhập sau khi Refresh (F5)",
+    "feature": "Đăng nhập",
+    "priority": "High"
+  },
+  "TC_DANGNHAP_045": {
+    "name": "Kiểm tra trạng thái đăng nhập giữa 2 tab",
+    "feature": "Đăng nhập",
+    "priority": "Medium"
+  },
+  "TC_DANGNHAP_047": {
+    "name": "Kiểm tra mở màn hình Đăng nhập khi đã đăng nhập",
+    "feature": "Đăng nhập",
+    "priority": "Medium"
+  },
+  "TC_DANGNHAP_048": {
+    "name": "Kiểm tra Copy/Paste vào Tài Khoản và Mật Khẩu có ký tự xuống dòng/tab",
+    "feature": "Đăng nhập",
+    "priority": "Low"
+  },
+  "TC_DANGNHAP_049": {
+    "name": "Kiểm tra đăng nhập với Mật Khẩu chứa ký tự đặc biệt/Unicode",
+    "feature": "Đăng nhập",
+    "priority": "Medium"
+  },
+  "TC_DANGNHAP_050": {
+    "name": "Kiểm tra thao tác sau khi token đăng nhập bị xóa/hết hạn",
+    "feature": "Đăng nhập",
+    "priority": "High"
+  },
+  "TC_DANGNHAP_051": {
+    "name": "Kiểm tra cùng tài khoản đăng nhập đồng thời trên 2 trình duyệt",
+    "feature": "Đăng nhập",
+    "priority": "Medium"
+  },
+  "TC_DANGNHAP_052": {
+    "name": "Kiểm tra mật khẩu không bị lộ trên URL và được gửi qua HTTPS (POST)",
+    "feature": "Đăng nhập",
+    "priority": "High"
+  },
+  "TC_DANGXUAT_001": {
+    "name": "Kiểm tra đăng xuất thành công",
+    "feature": "Đăng xuất",
+    "priority": "High"
+  },
+  "TC_DANGXUAT_002": {
+    "name": "Kiểm tra hiển thị popup xác nhận khi chọn Đăng xuất",
+    "feature": "Đăng xuất",
+    "priority": "High"
+  },
+  "TC_DANGXUAT_003": {
+    "name": "Kiểm tra nội dung popup xác nhận",
+    "feature": "Đăng xuất",
+    "priority": "Medium"
+  },
+  "TC_DANGXUAT_004": {
+    "name": "Kiểm tra nút Đồng ý",
+    "feature": "Đăng xuất",
+    "priority": "High"
+  },
+  "TC_DANGXUAT_005": {
+    "name": "Kiểm tra nút Hủy",
+    "feature": "Đăng xuất",
+    "priority": "High"
+  },
+  "TC_DANGXUAT_006": {
+    "name": "Kiểm tra hủy thao tác đăng xuất",
+    "feature": "Đăng xuất",
+    "priority": "High"
+  },
+  "TC_DANGXUAT_007": {
+    "name": "Kiểm tra popup đóng khi chọn Hủy",
+    "feature": "Đăng xuất",
+    "priority": "High"
+  },
+  "TC_DANGXUAT_008": {
+    "name": "Kiểm tra Session sau khi Hủy",
+    "feature": "Đăng xuất",
+    "priority": "High"
+  },
+  "TC_DANGXUAT_009": {
+    "name": "Kiểm tra điều hướng màn hình sau khi đăng xuất",
+    "feature": "Đăng xuất",
+    "priority": "High"
+  },
+  "TC_DANGXUAT_010": {
+    "name": "Kiểm tra Session bị hủy sau đăng xuất",
+    "feature": "Đăng xuất",
+    "priority": "High"
+  },
+  "TC_DANGXUAT_011": {
+    "name": "Kiểm tra Back sau đăng xuất",
+    "feature": "Đăng xuất",
+    "priority": "High"
+  },
+  "TC_DANGXUAT_012": {
+    "name": "Kiểm tra Refresh sau đăng xuất",
+    "feature": "Đăng xuất",
+    "priority": "High"
+  },
+  "TC_DANGXUAT_013": {
+    "name": "Kiểm tra không hiển thị thông tin người dùng sau đăng xuất",
+    "feature": "Đăng xuất",
+    "priority": "High"
+  },
+  "TC_DANGXUAT_014": {
+    "name": "Kiểm tra đăng xuất từ trang chủ",
+    "feature": "Đăng xuất",
+    "priority": "High"
+  },
+  "TC_DANGXUAT_015": {
+    "name": "Kiểm tra đăng xuất từ chức năng khác",
+    "feature": "Đăng xuất",
+    "priority": "High"
+  },
+  "TC_DANGXUAT_016": {
+    "name": "Kiểm tra click Hủy nhiều lần",
+    "feature": "Đăng xuất",
+    "priority": "Medium"
+  },
+  "TC_DANGXUAT_017": {
+    "name": "Kiểm tra click Đồng ý nhiều lần",
+    "feature": "Đăng xuất",
+    "priority": "High"
+  },
+  "TC_DANGXUAT_018": {
+    "name": "Kiểm tra click bên ngoài popup",
+    "feature": "Đăng xuất",
+    "priority": "Medium"
+  },
+  "TC_DANGXUAT_019": {
+    "name": "Kiểm tra nhấn ESC khi popup hiển thị",
+    "feature": "Đăng xuất",
+    "priority": "Medium"
+  },
+  "TC_DANGXUAT_020": {
+    "name": "Kiểm tra thứ tự Tab",
+    "feature": "Đăng xuất",
+    "priority": "Medium"
+  },
+  "TC_DANGXUAT_021": {
+    "name": "Kiểm tra đăng xuất bằng phím Enter",
+    "feature": "Đăng xuất",
+    "priority": "Medium"
+  },
+  "TC_DANGXUAT_022": {
+    "name": "Kiểm tra icon popup",
+    "feature": "Đăng xuất",
+    "priority": "Low"
+  },
+  "TC_DANGXUAT_023": {
+    "name": "Kiểm tra Giao diện popup trên Chrome",
+    "feature": "Đăng xuất",
+    "priority": "Medium"
+  },
+  "TC_DANGXUAT_024": {
+    "name": "Kiểm tra Giao diện popup trên Edge",
+    "feature": "Đăng xuất",
+    "priority": "Medium"
+  },
+  "TC_DANGXUAT_025": {
+    "name": "Kiểm tra Giao diện popup trên Firefox",
+    "feature": "Đăng xuất",
+    "priority": "Medium"
+  },
+  "TC_DANGXUAT_026": {
+    "name": "Kiểm tra Responsive trên mobile",
+    "feature": "Đăng xuất",
+    "priority": "High"
+  },
+  "TC_DANGXUAT_027": {
+    "name": "Kiểm tra Đăng xuất khi mất mạng",
+    "feature": "Đăng xuất",
+    "priority": "High"
+  },
+  "TC_DANGXUAT_028": {
+    "name": "Kiểm tra đăng xuất khi mở nhiều tab",
+    "feature": "Đăng xuất",
+    "priority": "High"
+  },
+  "TC_DANGXUAT_029": {
+    "name": "Kiểm tra không thực hiện nghiệp vụ sau đăng xuất",
+    "feature": "Đăng xuất",
+    "priority": "High"
+  },
+  "TC_DANGXUAT_030": {
+    "name": "Kiểm tra thông báo sau đăng xuất",
+    "feature": "Đăng xuất",
+    "priority": "High"
+  },
+  "TC_DANGXUAT_031": {
+    "name": "Kiểm tra nút Đăng xuất khi đăng nhập",
+    "feature": "Đăng xuất",
+    "priority": "High"
+  },
+  "TC_DANGXUAT_032": {
+    "name": "Kiểm tra nút Đăng xuất không còn sau đăng xuất",
+    "feature": "Đăng xuất",
+    "priority": "High"
+  },
+  "TC_DANGXUAT_033": {
+    "name": "Kiểm tra Popup không bị che khuất",
+    "feature": "Đăng xuất",
+    "priority": "Medium"
+  },
+  "TC_DANGXUAT_034": {
+    "name": "Kiểm tra khả năng thao tác các nút",
+    "feature": "Đăng xuất",
+    "priority": "High"
+  },
+  "TC_DANGXUAT_035": {
+    "name": "Kiểm tra hover nút Đồng ý",
+    "feature": "Đăng xuất",
+    "priority": "Low"
+  },
+  "TC_DANGXUAT_036": {
+    "name": "Kiểm tra hover nút Hủy",
+    "feature": "Đăng xuất",
+    "priority": "Low"
+  },
+  "TC_DANGXUAT_037": {
+    "name": "Kiểm tra đăng xuất chỉ ảnh hưởng tài khoản hiện tại",
+    "feature": "Đăng xuất",
+    "priority": "High"
+  },
+  "TC_DANGXUAT_038": {
+    "name": "Kiểm tra đăng xuất khi token đã hết hạn/bị xóa",
+    "feature": "Đăng xuất",
+    "priority": "High"
+  },
+  "TC_DANGXUAT_039": {
+    "name": "Kiểm tra truy cập chức năng Đăng xuất trên màn hình mobile",
+    "feature": "Đăng xuất",
+    "priority": "Medium"
+  },
+  "TC_DANGXUAT_040": {
+    "name": "Kiểm tra đăng xuất khi đang ở màn hình đặt vé đã chọn ghế",
+    "feature": "Đăng xuất",
+    "priority": "High"
+  },
+  "TC_TRANGCHU_001": {
+    "name": "Kiểm tra hiển thị Trang chủ",
+    "feature": "Home",
+    "priority": "High"
+  },
+  "TC_TRANGCHU_002": {
+    "name": "Kiểm tra hiển thị Logo",
+    "feature": "Header",
+    "priority": "Medium"
+  },
+  "TC_TRANGCHU_003": {
+    "name": "Kiểm tra Click Logo để về Trang chủ",
+    "feature": "Header",
+    "priority": "High"
+  },
+  "TC_TRANGCHU_004": {
+    "name": "Kiểm tra menu Lịch Chiếu",
+    "feature": "Header",
+    "priority": "High"
+  },
+  "TC_TRANGCHU_005": {
+    "name": "Kiểm tra menu Cụm Rạp",
+    "feature": "Header",
+    "priority": "High"
+  },
+  "TC_TRANGCHU_006": {
+    "name": "Kiểm tra menu Tin Tức",
+    "feature": "Header",
+    "priority": "Medium"
+  },
+  "TC_TRANGCHU_007": {
+    "name": "Kiểm tra menu Ứng Dụng",
+    "feature": "Header",
+    "priority": "Medium"
+  },
+  "TC_TRANGCHU_008": {
+    "name": "Kiểm tra trạng thái Header khi đăng nhập",
+    "feature": "Header",
+    "priority": "High"
+  },
+  "TC_TRANGCHU_009": {
+    "name": "Kiểm tra Header khi cuộn trang",
+    "feature": "Header",
+    "priority": "Medium"
+  },
+  "TC_TRANGCHU_010": {
+    "name": "Kiểm tra thứ tự Tab Header",
+    "feature": "Header",
+    "priority": "Medium"
+  },
+  "TC_TRANGCHU_011": {
+    "name": "Kiểm tra chức năng Đăng Nhập",
+    "feature": "Header",
+    "priority": "High"
+  },
+  "TC_TRANGCHU_012": {
+    "name": "Kiểm tra chức năng Đăng Ký",
+    "feature": "Header",
+    "priority": "High"
+  },
+  "TC_TRANGCHU_013": {
+    "name": "Kiểm tra khu vực bộ lọc tìm kiếm phim",
+    "feature": "Movie Search",
+    "priority": "High"
+  },
+  "TC_TRANGCHU_014": {
+    "name": "Kiểm tra dropdown Phim",
+    "feature": "Movie Search",
+    "priority": "High"
+  },
+  "TC_TRANGCHU_015": {
+    "name": "Kiểm tra lựa chọn phim trong dropdown",
+    "feature": "Movie Search",
+    "priority": "High"
+  },
+  "TC_TRANGCHU_016": {
+    "name": "Kiểm tra dropdown Rạp",
+    "feature": "Movie Search",
+    "priority": "High"
+  },
+  "TC_TRANGCHU_017": {
+    "name": "Kiểm tra lựa chọn Rạp",
+    "feature": "Movie Search",
+    "priority": "High"
+  },
+  "TC_TRANGCHU_018": {
+    "name": "Kiểm tra dropdown Ngày giờ chiếu",
+    "feature": "Movie Search",
+    "priority": "High"
+  },
+  "TC_TRANGCHU_019": {
+    "name": "Kiểm tra Tìm kiếm phim với đầy đủ điều kiện",
+    "feature": "Movie Search",
+    "priority": "High"
+  },
+  "TC_TRANGCHU_020": {
+    "name": "Kiểm tra Click MUA VÉ NGAY khi chưa chọn điều kiện",
+    "feature": "Movie Search",
+    "priority": "High"
+  },
+  "TC_TRANGCHU_021": {
+    "name": "Kiểm tra Chọn ngày giờ chiếu hợp lệ",
+    "feature": "Movie Search",
+    "priority": "High"
+  },
+  "TC_TRANGCHU_022": {
+    "name": "Kiểm tra Thay đổi Phim sau khi đã chọn Rạp",
+    "feature": "Movie Search",
+    "priority": "High"
+  },
+  "TC_TRANGCHU_024": {
+    "name": "Kiểm tra Mua vé khi chưa chọn Phim",
+    "feature": "Movie Search",
+    "priority": "High"
+  },
+  "TC_TRANGCHU_025": {
+    "name": "Kiểm tra Mua vé khi chưa chọn Rạp",
+    "feature": "Movie Search",
+    "priority": "High"
+  },
+  "TC_TRANGCHU_026": {
+    "name": "Kiểm tra Mua vé khi chưa chọn ngày giờ",
+    "feature": "Movie Search",
+    "priority": "High"
+  },
+  "TC_TRANGCHU_027": {
+    "name": "Kiểm tra danh sách phim đang hiển thị",
+    "feature": "Movie List",
+    "priority": "High"
+  },
+  "TC_TRANGCHU_028": {
+    "name": "Kiểm tra dữ liệu phim không bị trùng lặp",
+    "feature": "Movie List",
+    "priority": "Medium"
+  },
+  "TC_TRANGCHU_029": {
+    "name": "Kiểm tra poster phim",
+    "feature": "Movie List",
+    "priority": "Medium"
+  },
+  "TC_TRANGCHU_030": {
+    "name": "Kiểm tra tên phim",
+    "feature": "Movie List",
+    "priority": "Medium"
+  },
+  "TC_TRANGCHU_031": {
+    "name": "Kiểm tra nhãn độ tuổi phim",
+    "feature": "Movie List",
+    "priority": "High"
+  },
+  "TC_TRANGCHU_032": {
+    "name": "Kiểm tra Click vào poster phim trang 1",
+    "feature": "Movie List",
+    "priority": "High"
+  },
+  "TC_TRANGCHU_033": {
+    "name": "Kiểm tra Click vào tên phim",
+    "feature": "Movie List",
+    "priority": "High"
+  },
+  "TC_TRANGCHU_034": {
+    "name": "Kiểm tra phim ở trang 3",
+    "feature": "Movie List",
+    "priority": "High"
+  },
+  "TC_TRANGCHU_035": {
+    "name": "Kiểm tra Carousel danh sách phim",
+    "feature": "Movie List",
+    "priority": "Medium"
+  },
+  "TC_TRANGCHU_036": {
+    "name": "Kiểm tra indicator của Carousel",
+    "feature": "Movie List",
+    "priority": "Low"
+  },
+  "TC_TRANGCHU_037": {
+    "name": "Kiểm tra mô tả phim",
+    "feature": "Movie List",
+    "priority": "Low"
+  },
+  "TC_TRANGCHU_039": {
+    "name": "Kiểm tra danh sách Cụm Rạp trong lịch chiếu",
+    "feature": "Showtime",
+    "priority": "High"
+  },
+  "TC_TRANGCHU_040": {
+    "name": "Kiểm tra Chọn một Cụm Rạp trong lịch chiếu",
+    "feature": "Showtime",
+    "priority": "High"
+  },
+  "TC_TRANGCHU_041": {
+    "name": "Kiểm tra danh sách suất chiếu",
+    "feature": "Showtime",
+    "priority": "High"
+  },
+  "TC_TRANGCHU_042": {
+    "name": "Kiểm tra Click suất chiếu",
+    "feature": "Showtime",
+    "priority": "High"
+  },
+  "TC_TRANGCHU_043": {
+    "name": "Kiểm tra Poster phim trong lịch chiếu",
+    "feature": "Showtime",
+    "priority": "Medium"
+  },
+  "TC_TRANGCHU_044": {
+    "name": "Kiểm tra tên phim trong lịch chiếu",
+    "feature": "Showtime",
+    "priority": "Medium"
+  },
+  "TC_TRANGCHU_045": {
+    "name": "Kiểm tra Click suất chiếu còn hiệu lực",
+    "feature": "Showtime",
+    "priority": "High"
+  },
+  "TC_TRANGCHU_047": {
+    "name": "Kiểm tra nhiều suất chiếu cùng phim",
+    "feature": "Showtime",
+    "priority": "High"
+  },
+  "TC_TRANGCHU_048": {
+    "name": "Kiểm tra scroll khu vực lịch chiếu",
+    "feature": "Showtime",
+    "priority": "Medium"
+  },
+  "TC_TRANGCHU_050": {
+    "name": "Kiểm tra tab Điện Ảnh 24h",
+    "feature": "Tin Tức",
+    "priority": "Medium"
+  },
+  "TC_TRANGCHU_051": {
+    "name": "Kiểm tra tab Review",
+    "feature": "Tin Tức",
+    "priority": "Medium"
+  },
+  "TC_TRANGCHU_052": {
+    "name": "Kiểm tra tab Khuyến mãi",
+    "feature": "Tin Tức",
+    "priority": "Medium"
+  },
+  "TC_TRANGCHU_053": {
+    "name": "Kiểm tra nút XEM THÊM",
+    "feature": "Tin Tức",
+    "priority": "Medium"
+  },
+  "TC_TRANGCHU_054": {
+    "name": "Kiểm tra poster tab Điện Ảnh 24h",
+    "feature": "Tin Tức",
+    "priority": "Medium"
+  },
+  "TC_TRANGCHU_055": {
+    "name": "Kiểm tra poster tab Review",
+    "feature": "Tin Tức",
+    "priority": "Medium"
+  },
+  "TC_TRANGCHU_056": {
+    "name": "Kiểm tra poster tab Khuyến mãi",
+    "feature": "Tin Tức",
+    "priority": "Medium"
+  },
+  "TC_TRANGCHU_057": {
+    "name": "Kiểm tra Chuyển đổi liên tục giữa các tab",
+    "feature": "Tin Tức",
+    "priority": "Medium"
+  },
+  "TC_TRANGCHU_058": {
+    "name": "Kiểm tra nội dung tab Điện Ảnh 24h",
+    "feature": "Tin Tức",
+    "priority": "Medium"
+  },
+  "TC_TRANGCHU_059": {
+    "name": "Kiểm tra nội dung Review",
+    "feature": "Tin Tức",
+    "priority": "Medium"
+  },
+  "TC_TRANGCHU_060": {
+    "name": "Kiểm tra nội dung Khuyến mãi",
+    "feature": "Tin Tức",
+    "priority": "High"
+  },
+  "TC_TRANGCHU_061": {
+    "name": "Kiểm tra Click nội dung Điện Ảnh 24h",
+    "feature": "Tin Tức",
+    "priority": "Medium"
+  },
+  "TC_TRANGCHU_062": {
+    "name": "Kiểm tra Click nội dung Review",
+    "feature": "Tin Tức",
+    "priority": "Medium"
+  },
+  "TC_TRANGCHU_063": {
+    "name": "Kiểm tra Click nội dung Khuyến mãi",
+    "feature": "Tin Tức",
+    "priority": "Medium"
+  },
+  "TC_TRANGCHU_065": {
+    "name": "Kiểm tra Click APP MIỄN PHÍ - TẢI VỀ NGAY",
+    "feature": "Ứng dụng",
+    "priority": "Medium"
+  },
+  "TC_TRANGCHU_067": {
+    "name": "Kiểm tra nội dung quảng bá App",
+    "feature": "Ứng dụng",
+    "priority": "Low"
+  },
+  "TC_TRANGCHU_068": {
+    "name": "Kiểm tra hình ảnh điện thoại",
+    "feature": "Ứng dụng",
+    "priority": "Low"
+  },
+  "TC_TRANGCHU_069": {
+    "name": "Kiểm tra link \"TIX có hai phiên bảnIOS&Android\"",
+    "feature": "Ứng dụng",
+    "priority": "Medium"
+  },
+  "TC_TRANGCHU_070": {
+    "name": "Kiểm tra Footer",
+    "feature": "Footer",
+    "priority": "Medium"
+  },
+  "TC_TRANGCHU_071": {
+    "name": "Kiểm tra icon mạng xã hội",
+    "feature": "Footer",
+    "priority": "Low"
+  },
+  "TC_TRANGCHU_072": {
+    "name": "Kiểm tra thông tin TIX",
+    "feature": "Footer",
+    "priority": "Low"
+  },
+  "TC_TRANGCHU_073": {
+    "name": "Kiểm tra link thỏa thuận sử dụng",
+    "feature": "Footer",
+    "priority": "Medium"
+  },
+  "TC_TRANGCHU_074": {
+    "name": "Kiểm tra link Chính sách bảo mật",
+    "feature": "Footer",
+    "priority": "Medium"
+  },
+  "TC_TRANGCHU_075": {
+    "name": "Kiểm tra khu vực Đối tác",
+    "feature": "Footer",
+    "priority": "Low"
+  },
+  "TC_TRANGCHU_076": {
+    "name": "Kiểm tra Click logo đối tác",
+    "feature": "Footer",
+    "priority": "Low"
+  },
+  "TC_TRANGCHU_078": {
+    "name": "Kiểm tra thông tin bản quyền",
+    "feature": "Footer",
+    "priority": "Medium"
+  },
+  "TC_TRANGCHU_079": {
+    "name": "Kiểm tra Scroll toàn trang",
+    "feature": "Home",
+    "priority": "Medium"
+  },
+  "TC_TRANGCHU_085": {
+    "name": "Kiểm tra tải lại Trang chủ",
+    "feature": "Home",
+    "priority": "High"
+  },
+  "TC_TRANGCHU_091": {
+    "name": "Kiểm tra mở dropdown Rạp/Ngày giờ khi chưa chọn Phim",
+    "feature": "Movie Search",
+    "priority": "Medium"
+  },
+  "TC_TRANGCHU_092": {
+    "name": "Kiểm tra MUA VÉ NGAY truyền đúng Phim/Rạp/Suất sang màn hình đặt vé",
+    "feature": "Movie Search",
+    "priority": "High"
+  },
+  "TC_TRANGCHU_093": {
+    "name": "Kiểm tra click suất chiếu khi chưa đăng nhập",
+    "feature": "Showtime",
+    "priority": "High"
+  },
+  "TC_TRANGCHU_095": {
+    "name": "Kiểm tra chuyển đổi liên tục giữa các cụm rạp",
+    "feature": "Showtime",
+    "priority": "High"
+  },
+  "TC_TRANGCHU_096": {
+    "name": "Kiểm tra tên và địa chỉ các chi nhánh trong cụm rạp",
+    "feature": "Showtime",
+    "priority": "Medium"
+  },
+  "TC_PURCHASE_001": {
+    "name": "Kiểm tra hiển thị màn hình đặt vé",
+    "feature": "Đặt vé",
+    "priority": "High"
+  },
+  "TC_PURCHASE_002": {
+    "name": "Kiểm tra hiển thị Header",
+    "feature": "Đặt vé",
+    "priority": "Medium"
+  },
+  "TC_PURCHASE_003": {
+    "name": "Kiểm tra hiển thị sơ đồ ghế",
+    "feature": "Sơ đồ ghế",
+    "priority": "High"
+  },
+  "TC_PURCHASE_004": {
+    "name": "Kiểm tra hiển thị ghế thường",
+    "feature": "Sơ đồ ghế",
+    "priority": "High"
+  },
+  "TC_PURCHASE_005": {
+    "name": "Kiểm tra hiển thị ghế VIP",
+    "feature": "Sơ đồ ghế",
+    "priority": "High"
+  },
+  "TC_PURCHASE_006": {
+    "name": "Kiểm tra hiển thị ghế đã đặt",
+    "feature": "Sơ đồ ghế",
+    "priority": "High"
+  },
+  "TC_PURCHASE_007": {
+    "name": "Kiểm tra hiển thị chú thích trạng thái ghế",
+    "feature": "Sơ đồ ghế",
+    "priority": "Medium"
+  },
+  "TC_PURCHASE_008": {
+    "name": "Kiểm tra Chọn một ghế thường",
+    "feature": "Chọn ghế",
+    "priority": "High"
+  },
+  "TC_PURCHASE_009": {
+    "name": "Kiểm tra Chọn một ghế VIP",
+    "feature": "Chọn ghế",
+    "priority": "High"
+  },
+  "TC_PURCHASE_010": {
+    "name": "Kiểm tra Chọn nhiều ghế",
+    "feature": "Chọn ghế",
+    "priority": "High"
+  },
+  "TC_PURCHASE_011": {
+    "name": "Kiểm tra Bỏ chọn ghế đã chọn",
+    "feature": "Chọn ghế",
+    "priority": "High"
+  },
+  "TC_PURCHASE_012": {
+    "name": "Kiểm tra Không cho chọn ghế đã đặt",
+    "feature": "Chọn ghế",
+    "priority": "High"
+  },
+  "TC_PURCHASE_013": {
+    "name": "Kiểm tra trạng thái ghế sau khi chọn",
+    "feature": "Chọn ghế",
+    "priority": "High"
+  },
+  "TC_PURCHASE_014": {
+    "name": "Kiểm tra Chọn lại ghế sau khi bỏ chọn",
+    "feature": "Chọn ghế",
+    "priority": "Medium"
+  },
+  "TC_PURCHASE_015": {
+    "name": "Kiểm tra giới hạn số ghế được chọn",
+    "feature": "Chọn ghế",
+    "priority": "High"
+  },
+  "TC_PURCHASE_016": {
+    "name": "Kiểm tra hiển thị giá vé",
+    "feature": "Giá vé",
+    "priority": "High"
+  },
+  "TC_PURCHASE_017": {
+    "name": "Kiểm tra giá vé khi chưa chọn ghế",
+    "feature": "Giá vé",
+    "priority": "High"
+  },
+  "TC_PURCHASE_018": {
+    "name": "Kiểm tra giá vé khi chọn ghế thường",
+    "feature": "Giá vé",
+    "priority": "High"
+  },
+  "TC_PURCHASE_019": {
+    "name": "Kiểm tra giá vé khi chọn ghế VIP",
+    "feature": "Giá vé",
+    "priority": "High"
+  },
+  "TC_PURCHASE_020": {
+    "name": "Kiểm tra tổng tiền khi Kết hợp 2 loại ghế",
+    "feature": "Giá vé",
+    "priority": "High"
+  },
+  "TC_PURCHASE_021": {
+    "name": "Kiểm tra tổng tiền khi chọn nhiều loại ghế",
+    "feature": "Giá vé",
+    "priority": "High"
+  },
+  "TC_PURCHASE_022": {
+    "name": "Cập nhật tổng tiền khi bỏ ghế",
+    "feature": "Giá vé",
+    "priority": "High"
+  },
+  "TC_PURCHASE_023": {
+    "name": "Kiểm tra hiển thị cụm rạp",
+    "feature": "Thông tin đặt vé",
+    "priority": "High"
+  },
+  "TC_PURCHASE_024": {
+    "name": "Kiểm tra thông tin Rạp",
+    "feature": "Thông tin đặt vé",
+    "priority": "High"
+  },
+  "TC_PURCHASE_025": {
+    "name": "Kiểm tra hiển thị địa chỉ rạp",
+    "feature": "Thông tin đặt vé",
+    "priority": "Medium"
+  },
+  "TC_PURCHASE_026": {
+    "name": "Kiểm tra hiển thị ngày giờ chiếu",
+    "feature": "Thông tin đặt vé",
+    "priority": "High"
+  },
+  "TC_PURCHASE_027": {
+    "name": "Kiểm tra hiển thị tên phim",
+    "feature": "Thông tin đặt vé",
+    "priority": "High"
+  },
+  "TC_PURCHASE_028": {
+    "name": "Kiểm tra hiển thị danh sách ghế đã chọn",
+    "feature": "Thông tin đặt vé",
+    "priority": "High"
+  },
+  "TC_PURCHASE_029": {
+    "name": "Kiểm tra cập nhật danh sách khi bỏ ghế",
+    "feature": "Thông tin đặt vé",
+    "priority": "High"
+  },
+  "TC_PURCHASE_030": {
+    "name": "Kiểm tra Không chọn ghế nhưng nhấn ĐẶT VÉ",
+    "feature": "Đặt vé",
+    "priority": "High"
+  },
+  "TC_PURCHASE_031": {
+    "name": "Kiểm tra Đặt vé với 1 ghế",
+    "feature": "Đặt vé",
+    "priority": "High"
+  },
+  "TC_PURCHASE_032": {
+    "name": "Kiểm tra Đặt vé với nhiều ghế",
+    "feature": "Đặt vé",
+    "priority": "High"
+  },
+  "TC_PURCHASE_036": {
+    "name": "Kiểm tra Refresh trang sau khi chọn ghế",
+    "feature": "Chọn ghế",
+    "priority": "High"
+  },
+  "TC_PURCHASE_037": {
+    "name": "Kiểm tra Quay lại trang trước",
+    "feature": "Đặt vé",
+    "priority": "High"
+  },
+  "TC_PURCHASE_043": {
+    "name": "Kiểm tra double click nút ĐẶT VÉ",
+    "feature": "Đặt vé",
+    "priority": "High"
+  },
+  "TC_PURCHASE_044": {
+    "name": "Kiểm tra thao tác chọn/bỏ chọn liên tục",
+    "feature": "Đặt vé",
+    "priority": "Medium"
+  },
+  "TC_PURCHASE_045": {
+    "name": "Kiểm tra bảo toàn dữ liệu khi chuyển bước",
+    "feature": "Đặt vé",
+    "priority": "High"
+  },
+  "TC_PURCHASE_047": {
+    "name": "Kiểm tra Click ĐẶT VÉ khi chưa đăng nhập",
+    "feature": "Đặt vé",
+    "priority": "High"
+  },
+  "TC_PURCHASE_048": {
+    "name": "Kiểm tra Chọn Đồng ý trên popup yêu cầu đăng nhập",
+    "feature": "Đặt vé",
+    "priority": "High"
+  },
+  "TC_PURCHASE_049": {
+    "name": "Kiểm tra màn hình sau đăng nhập",
+    "feature": "Đặt vé",
+    "priority": "High"
+  },
+  "TC_PURCHASE_050": {
+    "name": "Kiểm tra Chọn Không trên popup yêu cầu đăng nhập",
+    "feature": "Đặt vé",
+    "priority": "High"
+  },
+  "TC_PURCHASE_051": {
+    "name": "Kiểm tra trạng thái ghế sau khi quay lại màn hình đặt vé",
+    "feature": "Đặt vé",
+    "priority": "High"
+  },
+  "TC_PURCHASE_052": {
+    "name": "Kiểm tra đặt vé khi chưa chọn ghế",
+    "feature": "Đặt vé",
+    "priority": "High"
+  },
+  "TC_PURCHASE_054": {
+    "name": "Kiểm tra giao diện popup yêu cầu đăng nhập",
+    "feature": "Đặt vé",
+    "priority": "Medium"
+  },
+  "TC_PURCHASE_055": {
+    "name": "Kiểm tra tính nhất quán trạng thái ghế khi tải lại trang",
+    "feature": "Đặt vé",
+    "priority": "High"
+  },
+  "TC_PURCHASE_057": {
+    "name": "Kiểm tra hiển thị Popup Đặt vé thành công",
+    "feature": "Popup Đặt vé thành công",
+    "priority": "High"
+  },
+  "TC_PURCHASE_058": {
+    "name": "Kiểm tra tiêu đề Popup",
+    "feature": "Popup Đặt vé thành công",
+    "priority": "High"
+  },
+  "TC_PURCHASE_059": {
+    "name": "Kiểm tra icon thành công",
+    "feature": "Popup Đặt vé thành công",
+    "priority": "Medium"
+  },
+  "TC_PURCHASE_060": {
+    "name": "Kiểm tra nội dung hướng dẫn sau khi đặt vé thành công",
+    "feature": "Popup Đặt vé thành công",
+    "priority": "High"
+  },
+  "TC_PURCHASE_061": {
+    "name": "Kiểm tra nút Đồng ý trên Popup",
+    "feature": "Popup Đặt vé thành công",
+    "priority": "High"
+  },
+  "TC_PURCHASE_062": {
+    "name": "Kiểm tra Click nút Đồng ý sau khi đặt vé thành công",
+    "feature": "Popup Đặt vé thành công",
+    "priority": "High"
+  },
+  "TC_PURCHASE_063": {
+    "name": "Kiểm tra không thể thao tác màn hình phía sau khi Popup hiển thị",
+    "feature": "Popup Đặt vé thành công",
+    "priority": "High"
+  },
+  "TC_PURCHASE_064": {
+    "name": "Kiểm tra nền phía sau Popup được làm mờ",
+    "feature": "Popup Đặt vé thành công",
+    "priority": "Medium"
+  },
+  "TC_PURCHASE_065": {
+    "name": "Kiểm tra Popup không bị che bởi Header",
+    "feature": "Popup Đặt vé thành công",
+    "priority": "Medium"
+  },
+  "TC_PURCHASE_066": {
+    "name": "Kiểm tra Popup hiển thị chính giữa màn hình",
+    "feature": "Popup Đặt vé thành công",
+    "priority": "Medium"
+  },
+  "TC_PURCHASE_067": {
+    "name": "Kiểm tra nội dung Popup khi đặt 1 ghế",
+    "feature": "Popup Đặt vé thành công",
+    "priority": "High"
+  },
+  "TC_PURCHASE_068": {
+    "name": "Kiểm tra nội dung Popup khi đặt nhiều ghế",
+    "feature": "Popup Đặt vé thành công",
+    "priority": "High"
+  },
+  "TC_PURCHASE_074": {
+    "name": "Kiểm tra không tạo thêm vé khi click Đồng ý nhiều lần",
+    "feature": "Popup Đặt vé thành công",
+    "priority": "High"
+  },
+  "TC_PURCHASE_075": {
+    "name": "Kiểm tra refresh trang khi Popup đang hiển thị",
+    "feature": "Popup Đặt vé thành công",
+    "priority": "High"
+  },
+  "TC_PURCHASE_076": {
+    "name": "Kiểm tra tính toàn vẹn giao dịch sau khi Popup thành công",
+    "feature": "Thông tin đặt vé",
+    "priority": "High"
+  },
+  "TC_PURCHASE_077": {
+    "name": "Kiểm tra giá ghế VIP so với ghế thường theo bảng giá cấu hình",
+    "feature": "Giá vé",
+    "priority": "High"
+  },
+  "TC_PURCHASE_078": {
+    "name": "Kiểm tra định dạng tiền tệ: phân tách nghìn, đơn vị VND, không số lẻ",
+    "feature": "Giá vé",
+    "priority": "Medium"
+  },
+  "TC_PURCHASE_080": {
+    "name": "Kiểm tra đổi suất chiếu sau khi đã chọn ghế",
+    "feature": "Chọn ghế",
+    "priority": "High"
+  },
+  "TC_PURCHASE_081": {
+    "name": "Kiểm tra truy cập trực tiếp URL màn hình đặt vé khi chưa đăng nhập",
+    "feature": "Đặt vé",
+    "priority": "High"
+  },
+  "TC_PURCHASE_082": {
+    "name": "Kiểm tra URL đặt vé với mã lịch chiếu không tồn tại",
+    "feature": "Đặt vé",
+    "priority": "High"
+  },
+  "TC_PURCHASE_084": {
+    "name": "E2E: Đặt vé thành công -> Lịch sử đặt vé hiển thị đúng vé mới",
+    "feature": "Đặt vé",
+    "priority": "High"
+  },
+  "TC_PURCHASE_085": {
+    "name": "Kiểm tra ghế vừa đặt chuyển sang trạng thái Đã đặt khi mở lại suất",
+    "feature": "Sơ đồ ghế",
+    "priority": "High"
+  },
+  "TC_PURCHASE_086": {
+    "name": "Đối soát tổng tiền: màn hình đặt vé với Lịch sử đặt vé",
+    "feature": "Giá vé",
+    "priority": "High"
+  },
+  "TC_PURCHASE_087": {
+    "name": "Kiểm tra đặt 2 giao dịch liên tiếp cho cùng suất chiếu",
+    "feature": "Đặt vé",
+    "priority": "Medium"
+  },
+  "TC_PURCHASE_092": {
+    "name": "Kiểm tra nhấn ESC hoặc click ngoài Popup Đặt vé thành công",
+    "feature": "Popup Đặt vé thành công",
+    "priority": "Medium"
+  },
+  "TC_ACCOUNT_001": {
+    "name": "Kiểm tra hiển thị đầy đủ thông tin tài khoản khi mở màn hình \"Cài đặt tài khoản chung\"",
+    "feature": "Cài đặt tài khoản chung",
+    "priority": "High"
+  },
+  "TC_ACCOUNT_002": {
+    "name": "Kiểm tra trường \"Tài Khoản\" không cho phép chỉnh sửa",
+    "feature": "Cài đặt tài khoản chung",
+    "priority": "High"
+  },
+  "TC_ACCOUNT_003": {
+    "name": "Kiểm tra trường \"Mật Khẩu\" mặc định hiển thị dạng ẩn (masked)",
+    "feature": "Cài đặt tài khoản chung",
+    "priority": "High"
+  },
+  "TC_ACCOUNT_004": {
+    "name": "Kiểm tra chức năng icon con mắt hiện/ẩn mật khẩu hoạt động đúng",
+    "feature": "Cài đặt tài khoản chung",
+    "priority": "Medium"
+  },
+  "TC_ACCOUNT_005": {
+    "name": "Kiểm tra cập nhật khi bỏ trống trường Mật khẩu",
+    "feature": "Cài đặt tài khoản chung",
+    "priority": "High"
+  },
+  "TC_ACCOUNT_006": {
+    "name": "Kiểm tra Cập nhật khi bỏ trống trường Họ tên",
+    "feature": "Cài đặt tài khoản chung",
+    "priority": "High"
+  },
+  "TC_ACCOUNT_007": {
+    "name": "Kiểm tra Cập nhật khi bỏ trống trường Email",
+    "feature": "Cài đặt tài khoản chung",
+    "priority": "High"
+  },
+  "TC_ACCOUNT_008": {
+    "name": "Kiểm tra Cập nhật với Email chứa khoảng trắng đầu cuối",
+    "feature": "Cài đặt tài khoản chung",
+    "priority": "Medium"
+  },
+  "TC_ACCOUNT_009": {
+    "name": "Kiểm tra Nhập Họ tên có ký tự tiếng Việt",
+    "feature": "Cài đặt tài khoản chung",
+    "priority": "Medium"
+  },
+  "TC_ACCOUNT_010": {
+    "name": "Kiểm tra thứ tự Tab trên form Cập nhật",
+    "feature": "Cài đặt tài khoản chung",
+    "priority": "Low"
+  },
+  "TC_ACCOUNT_011": {
+    "name": "Mật khẩu tại độ dài tối thiểu",
+    "feature": "Cài đặt tài khoản chung",
+    "priority": "Medium"
+  },
+  "TC_ACCOUNT_012": {
+    "name": "Mật khẩu ít hơn độ dài tối thiểu",
+    "feature": "Cài đặt tài khoản chung",
+    "priority": "Medium"
+  },
+  "TC_ACCOUNT_013": {
+    "name": "Họ tên chứa số",
+    "feature": "Cài đặt tài khoản chung",
+    "priority": "Medium"
+  },
+  "TC_ACCOUNT_014": {
+    "name": "Kiểm tra Unicode/Tiếng Việt trên toàn bộ form",
+    "feature": "Cài đặt tài khoản chung",
+    "priority": "Medium"
+  },
+  "TC_ACCOUNT_015": {
+    "name": "Kiểm tra dấu * tại các trường bắt buộc",
+    "feature": "Cài đặt tài khoản chung",
+    "priority": "Medium"
+  },
+  "TC_ACCOUNT_016": {
+    "name": "Kiểm tra trường \"Họ Tên\" cho phép chỉnh sửa và lưu thành công với dữ liệu hợp lệ",
+    "feature": "Cài đặt tài khoản chung",
+    "priority": "High"
+  },
+  "TC_ACCOUNT_017": {
+    "name": "Kiểm tra validate định dạng Email hợp lệ khi cập nhật",
+    "feature": "Cài đặt tài khoản chung",
+    "priority": "High"
+  },
+  "TC_ACCOUNT_018": {
+    "name": "Kiểm tra validate Email sai định dạng khi cập nhật",
+    "feature": "Cài đặt tài khoản chung",
+    "priority": "High"
+  },
+  "TC_ACCOUNT_019": {
+    "name": "Kiểm tra validate Email đã tồn tại trong hệ thống (trùng với tài khoản khác)",
+    "feature": "Cài đặt tài khoản chung",
+    "priority": "Medium"
+  },
+  "TC_ACCOUNT_020": {
+    "name": "Kiểm tra validate khi để trống trường \"Số điện thoại\" (bắt buộc *) và bấm Cập nhật",
+    "feature": "Cài đặt tài khoản chung",
+    "priority": "High"
+  },
+  "TC_ACCOUNT_021": {
+    "name": "Kiểm tra validate Số điện thoại đúng định dạng (10 số, bắt đầu bằng 0)",
+    "feature": "Cài đặt tài khoản chung",
+    "priority": "High"
+  },
+  "TC_ACCOUNT_022": {
+    "name": "Kiểm tra validate Số điện thoại sai định dạng khi cập nhật",
+    "feature": "Cài đặt tài khoản chung",
+    "priority": "High"
+  },
+  "TC_ACCOUNT_023": {
+    "name": "Kiểm tra hiển thị và trạng thái dropdown \"Mã Loại Người Dùng\"",
+    "feature": "Cài đặt tài khoản chung",
+    "priority": "Medium"
+  },
+  "TC_ACCOUNT_024": {
+    "name": "Kiểm tra cập nhật thành công khi tất cả các trường bắt buộc được nhập hợp lệ",
+    "feature": "Cài đặt tài khoản chung",
+    "priority": "High"
+  },
+  "TC_ACCOUNT_025": {
+    "name": "Kiểm tra dữ liệu sau khi cập nhật vẫn được giữ đúng sau khi F5/refresh hoặc mở lại màn hình",
+    "feature": "Cài đặt tài khoản chung",
+    "priority": "High"
+  },
+  "TC_ACCOUNT_026": {
+    "name": "Kiểm tra giới hạn độ dài ký tự cho phép nhập ở trường \"Họ Tên\"",
+    "feature": "Cài đặt tài khoản chung",
+    "priority": "Low"
+  },
+  "TC_ACCOUNT_027": {
+    "name": "Kiểm tra hệ thống xử lý an toàn khi nhập mã script/XSS vào các trường input",
+    "feature": "Cài đặt tài khoản chung",
+    "priority": "High"
+  },
+  "TC_ACCOUNT_029": {
+    "name": "Kiểm tra hiển thị màn hình Lịch sử đặt vé thành công khi user đã đăng nhập",
+    "feature": "Lịch sử đặt vé",
+    "priority": "High"
+  },
+  "TC_ACCOUNT_030": {
+    "name": "Kiểm tra hiển thị đầy đủ thông tin trên 1 vé trong danh sách lịch sử đặt vé",
+    "feature": "Lịch sử đặt vé",
+    "priority": "High"
+  },
+  "TC_ACCOUNT_031": {
+    "name": "Kiểm tra định dạng \"Ngày đặt\" hiển thị đúng dd-mm-yyyy | hh:mm",
+    "feature": "Lịch sử đặt vé",
+    "priority": "Medium"
+  },
+  "TC_ACCOUNT_032": {
+    "name": "Kiểm tra danh sách vé được sắp xếp đúng thứ tự theo thời gian đặt",
+    "feature": "Lịch sử đặt vé",
+    "priority": "Medium"
+  },
+  "TC_ACCOUNT_033": {
+    "name": "Kiểm tra hiển thị khi user chưa có lịch sử đặt vé nào (empty state)",
+    "feature": "Lịch sử đặt vé",
+    "priority": "High"
+  },
+  "TC_ACCOUNT_035": {
+    "name": "Kiểm tra giá vé hiển thị chính xác theo từng rạp/vé riêng biệt",
+    "feature": "Lịch sử đặt vé",
+    "priority": "High"
+  },
+  "TC_ACCOUNT_036": {
+    "name": "Kiểm tra user chưa đăng nhập không thể truy cập màn hình Lịch sử đặt vé",
+    "feature": "Lịch sử đặt vé",
+    "priority": "High"
+  },
+  "TC_ACCOUNT_037": {
+    "name": "Kiểm tra đóng popup \"Lịch sử đặt vé\" hoạt động đúng",
+    "feature": "Lịch sử đặt vé",
+    "priority": "Low"
+  },
+  "TC_ACCOUNT_038": {
+    "name": "Kiểm tra cuộn (scroll) danh sách khi có nhiều vé trong lịch sử",
+    "feature": "Lịch sử đặt vé",
+    "priority": "Medium"
+  },
+  "TC_ACCOUNT_039": {
+    "name": "Kiểm tra dữ liệu hiển thị đúng của user hiện tại đăng nhập, không lẫn dữ liệu user khác",
+    "feature": "Lịch sử đặt vé",
+    "priority": "High"
+  },
+  "TC_ACCOUNT_040": {
+    "name": "Kiểm tra tên rạp/cụm rạp hiển thị đúng định dạng và style (màu xanh lá)",
+    "feature": "Lịch sử đặt vé",
+    "priority": "Low"
+  },
+  "TC_ACCOUNT_041": {
+    "name": "Kiểm tra tên phim hiển thị đúng nội dung và style (màu đỏ) theo UI",
+    "feature": "Lịch sử đặt vé",
+    "priority": "Low"
+  },
+  "TC_ACCOUNT_043": {
+    "name": "Kiểm tra dữ liệu lịch sử đặt vé vẫn hiển thị đúng sau khi F5/refresh trang",
+    "feature": "Lịch sử đặt vé",
+    "priority": "Low"
+  },
+  "TC_ACCOUNT_044": {
+    "name": "Kiểm tra \"Thời lượng\" phim hiển thị đúng đơn vị và giá trị",
+    "feature": "Lịch sử đặt vé",
+    "priority": "Low"
+  },
+  "TC_ACCOUNT_045": {
+    "name": "Kiểm tra \"Giá vé\" có đúng với tổng số tiền thanh toán",
+    "feature": "Lịch sử đặt vé",
+    "priority": "Low"
+  },
+  "TC_ACCOUNT_046": {
+    "name": "Kiểm tra cập nhật với Email của chính tài khoản (không đổi)",
+    "feature": "Cài đặt tài khoản chung",
+    "priority": "High"
+  },
+  "TC_ACCOUNT_047": {
+    "name": "Kiểm tra cập nhật khi không thay đổi dữ liệu",
+    "feature": "Cài đặt tài khoản chung",
+    "priority": "Low"
+  },
+  "TC_ACCOUNT_048": {
+    "name": "Kiểm tra giá trị biên Số điện thoại: 9, 10, 11 chữ số",
+    "feature": "Cài đặt tài khoản chung",
+    "priority": "High"
+  },
+  "TC_ACCOUNT_049": {
+    "name": "Kiểm tra Số điện thoại dạng quốc tế (+84)",
+    "feature": "Cài đặt tài khoản chung",
+    "priority": "Medium"
+  },
+  "TC_ACCOUNT_050": {
+    "name": "Kiểm tra Số điện thoại có khoảng trắng đầu/cuối",
+    "feature": "Cài đặt tài khoản chung",
+    "priority": "Low"
+  },
+  "TC_ACCOUNT_051": {
+    "name": "Kiểm tra Họ Tên chỉ chứa khoảng trắng / có khoảng trắng đầu cuối",
+    "feature": "Cài đặt tài khoản chung",
+    "priority": "High"
+  },
+  "TC_ACCOUNT_052": {
+    "name": "Kiểm tra XSS tại trường Email khi cập nhật",
+    "feature": "Cài đặt tài khoản chung",
+    "priority": "High"
+  },
+  "TC_ACCOUNT_054": {
+    "name": "Kiểm tra mật khẩu hiện tại không được API trả về dạng plaintext",
+    "feature": "Cài đặt tài khoản chung",
+    "priority": "Medium"
+  },
+  "TC_ACCOUNT_057": {
+    "name": "Kiểm tra nhấn CẬP NHẬT liên tục nhiều lần",
+    "feature": "Cài đặt tài khoản chung",
+    "priority": "Medium"
+  },
+  "TC_ACCOUNT_058": {
+    "name": "Kiểm tra đóng popup khi có thay đổi chưa lưu",
+    "feature": "Cài đặt tài khoản chung",
+    "priority": "Medium"
+  },
+  "TC_ACCOUNT_059": {
+    "name": "Kiểm tra Header cập nhật tên sau khi đổi Họ Tên",
+    "feature": "Cài đặt tài khoản chung",
+    "priority": "High"
+  },
+  "TC_ACCOUNT_061": {
+    "name": "Kiểm tra số vé trong Lịch sử bằng số lần đặt thành công",
+    "feature": "Lịch sử đặt vé",
+    "priority": "High"
+  },
+  "MOVIE_DETAIL_001": {
+    "name": "Kiểm tra hiển thị màn hình chi tiết phim",
+    "feature": "Detail",
+    "priority": "High"
+  },
+  "MOVIE_DETAIL_002": {
+    "name": "Kiểm tra hiển thị poster phim",
+    "feature": "Detail",
+    "priority": "High"
+  },
+  "MOVIE_DETAIL_003": {
+    "name": "Kiểm tra hiển thị ngày phát hành",
+    "feature": "Detail",
+    "priority": "High"
+  },
+  "MOVIE_DETAIL_004": {
+    "name": "Kiểm tra hiển thị tên phim",
+    "feature": "Detail",
+    "priority": "High"
+  },
+  "MOVIE_DETAIL_005": {
+    "name": "Kiểm tra hiển thị thời lượng phim",
+    "feature": "Detail",
+    "priority": "Medium"
+  },
+  "MOVIE_DETAIL_006": {
+    "name": "Kiểm tra hiển thị điểm đánh giá",
+    "feature": "Detail",
+    "priority": "High"
+  },
+  "MOVIE_DETAIL_007": {
+    "name": "Kiểm tra hiển thị sao đánh giá",
+    "feature": "Detail",
+    "priority": "Medium"
+  },
+  "MOVIE_DETAIL_008": {
+    "name": "Kiểm tra nút Mua vé",
+    "feature": "Detail",
+    "priority": "High"
+  },
+  "MOVIE_DETAIL_009": {
+    "name": "Kiểm tra hiển thị danh sách cụm rạp",
+    "feature": "Detail",
+    "priority": "High"
+  },
+  "MOVIE_DETAIL_010": {
+    "name": "Kiểm tra hiển thị tên rạp",
+    "feature": "Detail",
+    "priority": "High"
+  },
+  "MOVIE_DETAIL_011": {
+    "name": "Kiểm tra hiển thị logo rạp",
+    "feature": "Detail",
+    "priority": "Medium"
+  },
+  "MOVIE_DETAIL_012": {
+    "name": "Kiểm tra hiển thị suất chiếu theo từng rạp",
+    "feature": "Detail",
+    "priority": "High"
+  },
+  "MOVIE_DETAIL_013": {
+    "name": "Kiểm tra hiển thị ngày giờ suất chiếu",
+    "feature": "Detail",
+    "priority": "High"
+  },
+  "MOVIE_DETAIL_014": {
+    "name": "Kiểm tra Chọn suất chiếu",
+    "feature": "Detail",
+    "priority": "High"
+  },
+  "MOVIE_DETAIL_015": {
+    "name": "Kiểm tra Chọn suất chiếu đã qua",
+    "feature": "Detail",
+    "priority": "High"
+  },
+  "MOVIE_DETAIL_016": {
+    "name": "Kiểm tra Phim không có suất chiếu",
+    "feature": "Detail",
+    "priority": "High"
+  },
+  "MOVIE_DETAIL_017": {
+    "name": "Kiểm tra Phim không tồn tại",
+    "feature": "Detail",
+    "priority": "High"
+  },
+  "MOVIE_DETAIL_018": {
+    "name": "Kiểm tra ID phim không hợp lệ",
+    "feature": "Detail",
+    "priority": "High"
+  },
+  "MOVIE_DETAIL_019": {
+    "name": "Kiểm tra menu Lịch Chiếu",
+    "feature": "Detail",
+    "priority": "High"
+  },
+  "MOVIE_DETAIL_020": {
+    "name": "Kiểm tra menu Cụm Rạp",
+    "feature": "Detail",
+    "priority": "Medium"
+  },
+  "MOVIE_DETAIL_021": {
+    "name": "Kiểm tra menu Tin Tức",
+    "feature": "Detail",
+    "priority": "Medium"
+  },
+  "MOVIE_DETAIL_022": {
+    "name": "Kiểm tra menu Ứng Dụng",
+    "feature": "Detail",
+    "priority": "Medium"
+  },
+  "MOVIE_DETAIL_023": {
+    "name": "Kiểm tra nút Đăng nhập",
+    "feature": "Detail",
+    "priority": "High"
+  },
+  "MOVIE_DETAIL_024": {
+    "name": "Kiểm tra nút Đăng ký",
+    "feature": "Detail",
+    "priority": "High"
+  },
+  "MOVIE_DETAIL_025": {
+    "name": "Kiểm tra Logo",
+    "feature": "Detail",
+    "priority": "Medium"
+  },
+  "MOVIE_DETAIL_026": {
+    "name": "Kiểm tra bố cục tổng thể",
+    "feature": "Detail",
+    "priority": "High"
+  },
+  "MOVIE_DETAIL_027": {
+    "name": "Kiểm tra cuộn trang",
+    "feature": "Detail",
+    "priority": "Medium"
+  },
+  "MOVIE_DETAIL_031": {
+    "name": "Kiểm tra Refresh màn hình",
+    "feature": "Detail",
+    "priority": "High"
+  },
+  "MOVIE_DETAIL_032": {
+    "name": "Kiểm tra ID phim bất thường",
+    "feature": "Detail",
+    "priority": "High"
+  },
+  "MOVIE_DETAIL_033": {
+    "name": "Kiểm tra Nhiều suất chiếu cùng rạp",
+    "feature": "Detail",
+    "priority": "High"
+  },
+  "MOVIE_DETAIL_035": {
+    "name": "Kiểm tra Bảo toàn thông tin khi mua vé",
+    "feature": "Detail",
+    "priority": "High"
+  },
+  "MOVIE_DETAIL_036": {
+    "name": "Kiểm tra các tab Lịch chiếu/Thông tin/Đánh giá",
+    "feature": "Detail",
+    "priority": "Medium"
+  },
+  "MOVIE_DETAIL_037": {
+    "name": "Kiểm tra nội dung/mô tả phim khi quá dài",
+    "feature": "Detail",
+    "priority": "Medium"
+  },
+  "MOVIE_DETAIL_038": {
+    "name": "Kiểm tra nút Play trailer trên chi tiết phim",
+    "feature": "Detail",
+    "priority": "Medium"
+  },
+  "MOVIE_DETAIL_039": {
+    "name": "Kiểm tra đổi rạp: suất chiếu cập nhật theo rạp mới",
+    "feature": "Detail",
+    "priority": "High"
+  },
+  "MOVIE_DETAIL_040": {
+    "name": "Kiểm tra suất chiếu sắp xếp tăng dần theo thời gian",
+    "feature": "Detail",
+    "priority": "Medium"
+  },
+  "MOVIE_DETAIL_041": {
+    "name": "Kiểm tra phim chưa có đánh giá (điểm = 0)",
+    "feature": "Detail",
+    "priority": "Medium"
+  },
+  "MOVIE_DETAIL_042": {
+    "name": "Kiểm tra số sao với điểm lẻ (7.5) và điểm tối đa (10)",
+    "feature": "Detail",
+    "priority": "Medium"
+  },
+  "MOVIE_DETAIL_043": {
+    "name": "Kiểm tra tên phim rất dài (> 100 ký tự)",
+    "feature": "Detail",
+    "priority": "Low"
+  },
+  "MOVIE_DETAIL_044": {
+    "name": "Kiểm tra xem chi tiết phim khi chưa đăng nhập",
+    "feature": "Detail",
+    "priority": "High"
+  },
+  "MOVIE_DETAIL_045": {
+    "name": "Kiểm tra URL chi tiết phim chứa payload XSS/SQLi",
+    "feature": "Detail",
+    "priority": "High"
+  },
+  "MOVIE_DETAIL_046": {
+    "name": "Kiểm tra Back từ màn hình đặt vé về chi tiết phim",
+    "feature": "Detail",
+    "priority": "Medium"
+  },
+  "MOVIE_DETAIL_048": {
+    "name": "Kiểm tra mở trực tiếp URL chi tiết phim trong tab mới (deep link)",
+    "feature": "Detail",
+    "priority": "High"
+  },
+  "MOVIE_DETAIL_050": {
+    "name": "Kiểm tra cụm rạp không có suất chiếu cho phim đang xem",
+    "feature": "Detail",
+    "priority": "Medium"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "demo1-playwright-framework",
+  "version": "1.0.0",
+  "description": "Playwright + TypeScript automation framework (POM) cho https://demo1.cybersoft.edu.vn/",
+  "private": true,
+  "scripts": {
+    "test": "playwright test --project=chromium",
+    "test:smoke": "playwright test --project=chromium --grep @smoke",
+    "test:register": "playwright test --project=chromium --grep @register",
+    "test:login": "playwright test --project=chromium --grep @login",
+    "test:logout": "playwright test --project=chromium --grep @logout",
+    "test:all-browsers": "playwright test",
+    "test:headed": "playwright test --project=chromium --workers=1 --headed",
+    "typecheck": "tsc --noEmit",
+    "report:html": "playwright show-report reports/html",
+    "report:allure": "allure generate reports/allure-results --clean -o reports/allure-report && allure open reports/allure-report",
+    "test:home": "playwright test --project=chromium --grep @trangchu",
+    "test:detail": "playwright test --project=chromium --grep @detail",
+    "test:purchase": "playwright test --project=chromium --grep @purchase",
+    "test:account": "playwright test --project=chromium --grep @account"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.50.0",
+    "@types/node": "^22.0.0",
+    "allure-playwright": "^3.0.0",
+    "allure-commandline": "^2.30.0",
+    "dotenv": "^16.4.5",
+    "typescript": "^5.6.0",
+    "winston": "^3.17.0"
+  }
+}

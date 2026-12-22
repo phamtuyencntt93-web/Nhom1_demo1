@@ -1,0 +1,48 @@
+{
+  "TC_DANGNHAP_009": {
+    "password": "12345678"
+  },
+  "TC_DANGNHAP_010": {
+    "account": "khongtontai{unique}",
+    "password": "123456"
+  },
+  "TC_DANGNHAP_014": {
+    "account": "   "
+  },
+  "TC_DANGNHAP_015": {
+    "spacesPassword": "{spaces}"
+  },
+  "TC_DANGNHAP_022": {
+    "account": "{repeat:A:300}"
+  },
+  "TC_DANGNHAP_023": {
+    "password": "{repeat:A:300}"
+  },
+  "TC_DANGNHAP_024": {
+    "account": "user<>@{unique}"
+  },
+  "TC_DANGNHAP_025": {
+    "password": "Abc@123456"
+  },
+  "TC_DANGNHAP_030": {
+    "account": "' OR '1'='1",
+    "password": "Wrong@Pass999"
+  },
+  "TC_DANGNHAP_031": {
+    "account": "<script>alert(1)</script>",
+    "password": "Wrong@Pass999"
+  },
+  "TC_DANGNHAP_041": {
+    "password": "Abc@123456"
+  },
+  "TC_DANGNHAP_043": {
+    "wrongPasswords": "000001,000002,000003,000004,000005"
+  },
+  "TC_DANGNHAP_048": {
+    "accountSuffix": "\n",
+    "passwordSuffix": "\t"
+  },
+  "TC_DANGNHAP_049": {
+    "password": "Mật@Khẩu#123"
+  }
+}

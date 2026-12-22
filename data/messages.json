@@ -1,0 +1,18 @@
+{
+  "messages": {
+    "required": "Đây là trường bắt buộc !",
+    "passwordMismatch": "Mật khẩu không khớp !",
+    "passwordMin": "Mật khẩu phải có ít nhất 6 kí tự !",
+    "invalidData": "Dữ liệu không hợp lệ",
+    "registerSuccess": "Đăng ký thành công",
+    "accountExists": "Tài khoản đã tồn tại",
+    "emailExists": "Email đã tồn tại",
+    "loginSuccess": "Đăng nhập thành công",
+    "loginFail": "Tài khoản hoặc mật khẩu không đúng!",
+    "loginTitle": "Đăng nhập",
+    "logoutConfirm": "Bạn có muốn đăng xuất ?",
+    "logoutDone": "Đã Đăng xuất",
+    "logoutButton": "Đăng xuất",
+    "notLoggedIn": "chưa đăng nhập"
+  }
+}

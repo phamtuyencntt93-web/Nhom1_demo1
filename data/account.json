@@ -1,0 +1,6 @@
+{
+  "_default": { "fullName": "Nguyễn Văn A", "phone": "0912345678", "newPassword": "Abc@123456" },
+  "TC_ACCOUNT_018": { "invalidEmails": "lan.nguyen{unique}@,abc{unique}.com,{unique}" },
+  "TC_ACCOUNT_022": { "invalidPhones": "091abc5678,0912,091-234-5678" },
+  "TC_ACCOUNT_048": { "short": "091234567", "valid": "0912345678", "long": "09123456789" }
+}
