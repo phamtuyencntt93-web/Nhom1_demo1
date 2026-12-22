@@ -7,7 +7,7 @@ Danh sách test case và file chứa test: `TRACEABILITY.csv`.
 ## Yêu cầu
 
 - Node.js 18 trở lên (khuyến nghị 22)
-- Git
+
 
 ## Cài đặt
 
@@ -65,15 +65,15 @@ data/                    dữ liệu test (JSON), key là Test Case ID
 src/utils/               logger, sinh và đọc dữ liệu, theo dõi mạng
 src/components/          popup thông báo, header
 src/pages/               Page Object cho từng màn hình
-src/actions/             nghiệp vụ dùng làm điều kiện đầu: đăng ký, đăng nhập, đăng xuất, đặt vé
+src/actions/             nghiệp vụ: đăng ký, đăng nhập, đăng xuất, đặt vé
 src/fixtures/base.test.ts  fixture, hook setup/teardown, log
 tests/                   các file kịch bản *.spec.ts
 ```
 
 ## Lưu ý
 
-- Test đặt vé tạo vé thật và làm giảm số ghế của suất chiếu nên mặc định bị bỏ qua. Đặt `BOOKING_ENABLED=true` để chạy.
-- Test đổi mật khẩu và thử nâng quyền mặc định bị bỏ qua. Đặt `DESTRUCTIVE_ENABLED=true` để chạy.
-- Nếu suất chiếu ở `PROTECTED_PATH` hết ghế, test tự tìm suất khác còn ghế.
-- Một số test đỏ khi website chưa đáp ứng yêu cầu trong Excel; đó là lỗi của website, không phải của framework.
-"# Nhom1_demo1" 
+- Test đặt vé tạo vé thật và làm giảm số ghế của suất chiếu nên mặc định để false. Đặt `BOOKING_ENABLED=true` để chạy.
+- Test đổi mật khẩu và thử nâng quyền mặc định để false. Đặt `DESTRUCTIVE_ENABLED=true` để chạy.
+- Nếu suất chiếu ở `PROTECTED_PATH` hết ghế, thay đường dẫn có suất chiếu còn ghế.
+
+
