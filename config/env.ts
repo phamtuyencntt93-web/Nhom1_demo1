@@ -15,7 +15,7 @@ export const env = {
   retries: num(process.env.RETRIES, process.env.CI ? 1 : 0),
   protectedPath: process.env.PROTECTED_PATH ?? 'purchase/43997',
   destructiveEnabled: bool(process.env.DESTRUCTIVE_ENABLED, false),
-  bookingEnabled: bool(process.env.BOOKING_ENABLED, true),
+  bookingEnabled: bool(process.env.BOOKING_ENABLED, false),
   validAccount: process.env.VALID_ACCOUNT?.trim() || undefined,
   validPassword: process.env.VALID_PASSWORD?.trim() || undefined,
   timeouts: {
